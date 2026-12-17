@@ -1,12 +1,18 @@
 # Sky Islands
 
-A cozy floating-island builder that grows as you study in Anki.
+Do anki ➡️ build and customize sky islands :)
 
-## Install or upgrade
+<img width="1600" height="1000" alt="sky_islands_1_sky" src="https://github.com/user-attachments/assets/62ed3e92-31ba-4d42-8183-80a1c4bcf2da" />
 
-In Anki, open **Tools → Add-ons → Install from file…**, pick `sky_islands.ankiaddon`, then restart Anki. Open the game from **Tools → Sky Islands**.
+<img width="1600" height="1000" alt="sky_islands_2_cottage" src="https://github.com/user-attachments/assets/d69c1506-2add-4a29-907d-06069fca7f9f" />
 
-Upgrading from version 1 works the same way: install the new file over the old one. Your world, your GitHub token and your friend's code all carry over, and the friend's code moves into the new friends list on its own. You and your friends don't need to upgrade at the same time. An older version can still visit a newer sky; it just won't see inside buildings.
+<img width="1600" height="1000" alt="sky_islands_3_library" src="https://github.com/user-attachments/assets/0a0dd818-b523-4c4c-8b83-a5dbfb577ec7" />
+
+<img width="1600" height="1000" alt="sky_islands_4_animals" src="https://github.com/user-attachments/assets/e1de5b08-d8f3-4c3b-8ac0-480a79aba703" />
+
+<img width="1600" height="1000" alt="sky_islands_5_night" src="https://github.com/user-attachments/assets/458adbc6-d517-4351-b119-c019a60d08d1" />
+
+<img width="1600" height="1000" alt="sky_islands_6_friends" src="https://github.com/user-attachments/assets/b66a5a04-a9e6-4981-9e55-5404667b8415" />
 
 ## How it works
 
@@ -15,32 +21,6 @@ Upgrading from version 1 works the same way: install the new file over the old o
 - Your world started empty the day you installed. Past reviews don't count.
 - There is one world per Anki profile, saved in this add-on's `user_files` folder.
 - Removing anything gives back everything it cost. Raising an island can't be undone.
-
-## Inside buildings
-
-Click a cottage, windmill, stargazer tower or cloud library to step inside. Each room has its own fixed centerpiece, and every building has its own room.
-
-- Pick furniture or rugs from the tray, then click the floor. Press **R** to turn a piece before placing it.
-- Sofas, beds and desks take 2 tiles, the dining table takes 4, and the rugs take up to 9.
-- Rugs lie flat, so furniture and animals can go on top of them.
-- Press Esc or **Step outside** to go back.
-
-## Animals
-
-Pick an animal from the Animals tab, click an open spot, and give it a name. Animals live either outside on an island or inside a room, and wander around on their own. Click one of yours to rename it, move it somewhere else, or let it go (you get back what it cost).
-
-- Up to 4 animals per island, 3 per room, and 5 in the cloud library.
-- Each home keeps one free spot per animal, so the game won't let you fill every tile.
-- Flowers, garden plots and pet beds count as open ground.
-- Removing a building moves its animals outside rather than losing them.
-
-Controls: drag to move around, pinch (or the + and − buttons) to zoom.
-
-## Day and night
-
-The sky follows your Mac's clock: night, dawn, sunrise, day, golden hour, sunset and dusk, blending smoothly into each other. The sun crosses the sky by day and the moon and stars come out at night. After dark the islands dim, lanterns, windows, lamps, fireplaces and crystals glow, and fireflies come out. When you visit a friend you see their sky at your time of day.
-
-The switch times are in `web/rules.json` under `"sky"` → `"times"`. Change them to match sunrise and sunset where you live, or set `"day_night"` to `false` to keep it daytime always.
 
 ## Sharing with friends
 
@@ -57,3 +37,5 @@ Your world is saved to a secret gist a short while after you study, after you bu
 ## Tuning
 
 Costs, rewards, room sizes, animal limits, pet name suggestions and day/night times live in `web/rules.json`. Both the Python and the game read it, so changing a number there changes it everywhere. Restart Anki after editing.
+
+*Note: this was created using Claude Opus 5.5*

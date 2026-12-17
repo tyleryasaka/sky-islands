@@ -1,0 +1,194 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-timber" viewBox="0 0 24 24">
+    <rect x="3" y="7" width="15" height="10" rx="2" fill="#b07a4f"/>
+    <rect x="3" y="7" width="15" height="3" rx="1.5" fill="#c9915f"/>
+    <ellipse cx="18" cy="12" rx="3.4" ry="5" fill="#e8c493"/>
+    <ellipse cx="18" cy="12" rx="2" ry="3" fill="none" stroke="#b9875a" stroke-width="1"/>
+    <circle cx="18" cy="12" r="0.8" fill="#b9875a"/>
+  </symbol>
+  <symbol id="i-stone" viewBox="0 0 24 24">
+    <path d="M4 16.5 6.5 9 11 6l6 1.5 3 6-2 4.5H7z" fill="#9aa3b5"/>
+    <path d="M6.5 9 11 6l6 1.5-4 3.2z" fill="#c3cad7"/>
+    <path d="M13 10.7 17 7.5l3 6-2 4.5z" fill="#7d879b"/>
+  </symbol>
+  <symbol id="i-crystal" viewBox="0 0 24 24">
+    <path d="M12 2.5 18 9l-6 12.5L6 9z" fill="#a88bf0"/>
+    <path d="M12 2.5 18 9h-6z" fill="#d7c9ff"/>
+    <path d="M12 2.5 6 9h6z" fill="#bea8fa"/>
+    <path d="M12 9h6l-6 12.5z" fill="#8a6ee0"/>
+  </symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm8.3 4.6-1.6-.3a6.9 6.9 0 0 0-.7-1.7l.9-1.4a.8.8 0 0 0-.1-1l-1.5-1.5a.8.8 0 0 0-1-.1l-1.4.9a6.9 6.9 0 0 0-1.7-.7l-.3-1.6a.8.8 0 0 0-.8-.7h-2.2a.8.8 0 0 0-.8.7l-.3 1.6c-.6.2-1.2.4-1.7.7l-1.4-.9a.8.8 0 0 0-1 .1L4.2 8.7a.8.8 0 0 0-.1 1l.9 1.4c-.3.5-.5 1.1-.7 1.7l-1.6.3a.8.8 0 0 0-.7.8v2.2c0 .4.3.7.7.8l1.6.3c.2.6.4 1.2.7 1.7l-.9 1.4a.8.8 0 0 0 .1 1l1.5 1.5c.3.3.7.3 1 .1l1.4-.9c.5.3 1.1.5 1.7.7l.3 1.6c.1.4.4.7.8.7h2.2c.4 0 .7-.3.8-.7l.3-1.6c.6-.2 1.2-.4 1.7-.7l1.4.9c.3.2.7.2 1-.1l1.5-1.5c.3-.3.3-.7.1-1l-.9-1.4c.3-.5.5-1.1.7-1.7l1.6-.3c.4-.1.7-.4.7-.8V13.9a.8.8 0 0 0-.7-.8Z" transform="translate(0 -2)"/>
+  </symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M7 18.5a4.5 4.5 0 0 1-.6-9 6 6 0 0 1 11.4 1.6A3.8 3.8 0 0 1 17.5 18.5z"/>
+  </symbol>
+  <symbol id="i-door" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 20.5V5.5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v15M3.5 20.5h17"/>
+    <circle cx="14.6" cy="12.5" r="1.1" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m7 10 5 5 5-5"/>
+  </symbol>
+  <symbol id="i-turn" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 12a7 7 0 1 0 2.1-5"/>
+    <path fill="currentColor" d="M4 3.5v6h6z"/>
+  </symbol>
+  <symbol id="i-return" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 14 4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>
+  </symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M19 12a7 7 0 1 1-2.1-5"/>
+    <path fill="currentColor" d="M20 3.5v6h-6z"/>
+  </symbol>
+</svg>
+
+<canvas id="world" aria-label="Your floating islands"></canvas>
+
+<header class="hud-top">
+  <div class="top-left">
+    <div class="plaque">
+      <h1 id="sky-name">Your sky</h1>
+      <p id="sky-sub">No cards answered yet</p>
+    </div>
+    <button class="exit" id="exit-room" hidden><svg><use href="#i-door"/></svg>Step outside</button>
+    <button class="sync" id="sync"><svg><use href="#i-cloud"/></svg><span id="sync-text">Not sharing yet</span></button>
+  </div>
+
+  <div class="view-toggle" role="tablist" aria-label="Whose sky to view">
+    <button id="view-mine" role="tab" aria-selected="true" class="on">My sky</button>
+    <button id="view-friend" role="tab" aria-selected="false" aria-haspopup="menu"><span id="view-friend-label">Visit a friend</span><svg class="chev"><use href="#i-chev"/></svg></button>
+  </div>
+
+  <div class="top-right">
+    <div class="resources" id="resources" aria-live="polite">
+      <div class="res" id="res-timber" title="Timber: one per card answered">
+        <svg><use href="#i-timber"/></svg><span class="n">0</span>
+      </div>
+      <div class="res" id="res-stone" title="Stone: one per card answered">
+        <svg><use href="#i-stone"/></svg><span class="n">0</span>
+      </div>
+      <div class="res res-crystal" id="res-crystal" title="Sky crystals: one per new card learned">
+        <svg><use href="#i-crystal"/></svg><span class="n">0</span>
+      </div>
+    </div>
+    <button class="icon-btn" id="settings-btn" aria-label="Settings"><svg><use href="#i-gear"/></svg></button>
+  </div>
+</header>
+
+<div id="visit-menu" class="visit-menu" role="menu" hidden></div>
+
+<div id="friend-banner" class="banner" hidden>
+  <span id="friend-text"></span>
+  <button class="link-btn" id="friend-refresh"><svg><use href="#i-refresh"/></svg>Refresh</button>
+</div>
+
+<section id="welcome" class="welcome" hidden>
+  <h2>A rock in the clouds</h2>
+  <p>Every card you answer in Anki gathers one timber and one stone. Every new card you learn also brings a sky crystal.</p>
+  <p>Study a little, then come back here to build. Your sky grows from today, not from your past reviews.</p>
+  <button class="primary" id="welcome-ok">Start building</button>
+</section>
+
+<div id="unlock" class="unlock" hidden>
+  <button id="unlock-btn">
+    <span class="unlock-title" id="unlock-title"></span>
+    <span class="cost" id="unlock-cost"></span>
+  </button>
+</div>
+
+<div id="confirm" class="confirm" hidden role="dialog" aria-modal="false">
+  <p id="confirm-text"></p>
+  <div class="row">
+    <button id="confirm-no">Not yet</button>
+    <button class="primary" id="confirm-yes">Yes</button>
+  </div>
+</div>
+
+<footer class="hud-bottom">
+  <div></div>
+
+  <nav class="tray" id="tray" aria-label="Build">
+    <div class="tray-tabs" id="tray-tabs"></div>
+    <div class="tray-items" id="tray-items"></div>
+    <div class="tray-sep"></div>
+    <button class="tool" id="tool-remove" aria-pressed="false" title="Remove something and get its materials back">
+      <svg><use href="#i-return"/></svg><span>Remove</span>
+    </button>
+  </nav>
+
+  <div class="zoom">
+    <button class="icon-btn small" id="zoom-out" aria-label="Zoom out">−</button>
+    <button class="icon-btn small" id="zoom-in" aria-label="Zoom in">+</button>
+    <button class="icon-btn small" id="zoom-fit" aria-label="Show all islands">◎</button>
+  </div>
+</footer>
+
+<div id="hint" class="hint" hidden></div>
+<div id="tooltip" class="tooltip" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<div id="floaters"></div>
+
+<div id="settings" class="modal-backdrop" hidden>
+  <form class="modal" id="settings-form" autocomplete="off" onsubmit="return false">
+    <h2>Settings</h2>
+
+    <label for="set-name">Name of your sky</label>
+    <input id="set-name" maxlength="40" placeholder="Wren's sky">
+
+    <h3>Sharing with a friend</h3>
+    <p class="help">Worlds are shared through a secret GitHub gist. It only holds your sky's name, buildings, resources and card counts.</p>
+
+    <label for="set-token">GitHub token</label>
+    <input id="set-token" type="password" placeholder="Paste a token with the gist scope">
+    <p class="help" id="token-status"></p>
+    <p class="help">To make one, open GitHub settings, then Developer settings, then Personal access tokens (classic), and generate a token with only the gist box ticked.</p>
+
+    <label>Your world code</label>
+    <div class="code-row">
+      <input id="set-mycode" readonly placeholder="Created after your first save">
+      <button type="button" id="copy-code">Copy</button>
+    </div>
+    <p class="help">Send this to your friend so they can visit your sky.</p>
+
+    <label>Friends' world codes</label>
+    <div id="friend-list" class="friend-list"></div>
+    <button type="button" class="add-friend" id="add-friend">Add a friend</button>
+    <p class="help">Each friend adds your code on their side too.</p>
+
+    <div class="row end">
+      <button type="button" id="settings-sync">Save to cloud now</button>
+      <button type="button" id="settings-cancel">Cancel</button>
+      <button type="button" class="primary" id="settings-save">Save settings</button>
+    </div>
+  </form>
+</div>
+
+<div id="name-dialog" class="modal-backdrop" hidden>
+  <div class="modal small" role="dialog" aria-labelledby="name-title">
+    <h2 id="name-title">Name your cat</h2>
+    <p class="help" id="name-help"></p>
+    <label for="name-input">Name</label>
+    <input id="name-input" maxlength="20" autocomplete="off">
+    <div class="row end">
+      <button type="button" class="left" id="name-shuffle">Suggest another</button>
+      <button type="button" id="name-cancel">Cancel</button>
+      <button type="button" class="primary" id="name-ok">Adopt</button>
+    </div>
+  </div>
+</div>
+
+<div id="pet-card" class="pet-card" hidden role="dialog" aria-labelledby="pet-name">
+  <button class="pet-close" id="pet-close" aria-label="Close">×</button>
+  <h3 id="pet-name"></h3>
+  <p id="pet-where"></p>
+  <label for="pet-rename">Name</label>
+  <div class="code-row"><input id="pet-rename" maxlength="20" autocomplete="off"><button type="button" id="pet-rename-btn">Rename</button></div>
+  <label for="pet-move">Home</label>
+  <div class="code-row"><select id="pet-move"></select><button type="button" id="pet-move-btn">Move</button></div>
+  <button type="button" class="release" id="pet-release">Let them go</button>
+  <div id="pet-release-confirm" class="release-confirm" hidden>
+    <p>Say goodbye? You get back what they cost.</p>
+    <div class="row"><button type="button" id="pet-keep">Keep</button><button type="button" class="primary" id="pet-bye">Say goodbye</button></div>
+  </div>
+</div>

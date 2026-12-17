@@ -1,0 +1,631 @@
+{
+  "rewards": {
+    "per_answer": {
+      "timber": 1,
+      "stone": 1
+    },
+    "new_card_bonus": {
+      "crystal": 1
+    }
+  },
+  "resources": {
+    "timber": {
+      "name": "Timber"
+    },
+    "stone": {
+      "name": "Stone"
+    },
+    "crystal": {
+      "name": "Sky crystals"
+    }
+  },
+  "buildings": {
+    "pine": {
+      "name": "Cloud pine",
+      "cost": {
+        "timber": 6
+      },
+      "desc": "A hardy pine that grows above the clouds."
+    },
+    "flowers": {
+      "name": "Wildflowers",
+      "cost": {
+        "timber": 3,
+        "stone": 2
+      },
+      "desc": "A patch of little flowers.",
+      "walkable": true
+    },
+    "lantern": {
+      "name": "Sky lantern",
+      "cost": {
+        "timber": 4,
+        "stone": 4
+      },
+      "desc": "Glows softly at the island's edge."
+    },
+    "blossom": {
+      "name": "Blossom tree",
+      "cost": {
+        "timber": 10,
+        "crystal": 1
+      },
+      "desc": "Drops petals on the breeze."
+    },
+    "garden": {
+      "name": "Garden plot",
+      "cost": {
+        "timber": 15,
+        "stone": 5
+      },
+      "desc": "Neat rows of sprouts.",
+      "walkable": true
+    },
+    "well": {
+      "name": "Stone well",
+      "cost": {
+        "timber": 8,
+        "stone": 30
+      },
+      "desc": "Cool water drawn from a cloud spring."
+    },
+    "cottage": {
+      "name": "Cottage",
+      "cost": {
+        "timber": 30,
+        "stone": 20
+      },
+      "desc": "A cozy home with a smoking chimney."
+    },
+    "pond": {
+      "name": "Lily pond",
+      "cost": {
+        "stone": 20,
+        "crystal": 2
+      },
+      "desc": "Still water and lily pads."
+    },
+    "windmill": {
+      "name": "Windmill",
+      "cost": {
+        "timber": 70,
+        "stone": 45,
+        "crystal": 3
+      },
+      "desc": "Turns gently in the high winds."
+    },
+    "balloon": {
+      "name": "Hot-air balloon",
+      "cost": {
+        "timber": 45,
+        "stone": 10,
+        "crystal": 8
+      },
+      "desc": "Tethered and bobbing in the breeze."
+    },
+    "tower": {
+      "name": "Stargazer tower",
+      "cost": {
+        "timber": 35,
+        "stone": 100,
+        "crystal": 6
+      },
+      "desc": "A domed tower with a brass telescope."
+    },
+    "crystal": {
+      "name": "Crystal spire",
+      "cost": {
+        "timber": 20,
+        "stone": 30,
+        "crystal": 15
+      },
+      "desc": "Shards of sky crystal, softly humming."
+    },
+    "dock": {
+      "name": "Airship dock",
+      "cost": {
+        "timber": 120,
+        "stone": 70,
+        "crystal": 12
+      },
+      "desc": "A little airship waits at the pier."
+    },
+    "library": {
+      "name": "Cloud library",
+      "cost": {
+        "timber": 160,
+        "stone": 160,
+        "crystal": 25
+      },
+      "desc": "Every card you've learned, shelved."
+    }
+  },
+  "islands": [
+    {
+      "id": 0,
+      "name": "Home Rock",
+      "x": 0,
+      "y": 0,
+      "parent": null,
+      "cost": null,
+      "shape": [
+        ".###.",
+        "#####",
+        "#####",
+        "#####",
+        ".###."
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Windward Isle",
+      "x": 420,
+      "y": -190,
+      "parent": 0,
+      "cost": {
+        "timber": 60,
+        "stone": 60,
+        "crystal": 15
+      },
+      "shape": [
+        "###.",
+        "####",
+        "####",
+        ".###"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Mossfall",
+      "x": -420,
+      "y": -170,
+      "parent": 0,
+      "cost": {
+        "timber": 150,
+        "stone": 150,
+        "crystal": 35
+      },
+      "shape": [
+        ".###",
+        "####",
+        "####",
+        "###."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Lantern Peak",
+      "x": 0,
+      "y": -420,
+      "parent": 1,
+      "cost": {
+        "timber": 300,
+        "stone": 300,
+        "crystal": 60
+      },
+      "shape": [
+        ".##.",
+        "####",
+        "####",
+        ".##."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Sunspire",
+      "x": 480,
+      "y": 215,
+      "parent": 0,
+      "cost": {
+        "timber": 500,
+        "stone": 500,
+        "crystal": 90
+      },
+      "shape": [
+        "###",
+        "###",
+        "###"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Cloudberry",
+      "x": -500,
+      "y": 225,
+      "parent": 0,
+      "cost": {
+        "timber": 800,
+        "stone": 800,
+        "crystal": 130
+      },
+      "shape": [
+        "..##.",
+        ".####",
+        "#####",
+        "####.",
+        ".##.."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Starfall Crown",
+      "x": 400,
+      "y": -610,
+      "parent": 3,
+      "cost": {
+        "timber": 1200,
+        "stone": 1200,
+        "crystal": 200
+      },
+      "shape": [
+        "..##..",
+        ".####.",
+        "######",
+        "######",
+        ".####.",
+        "..##.."
+      ]
+    }
+  ],
+  "rooms": {
+    "cottage": {
+      "name": "Cottage",
+      "size": [
+        5,
+        5
+      ],
+      "style": "cottage",
+      "animal_cap": 3,
+      "fixture": {
+        "type": "fireplace",
+        "name": "Fireplace",
+        "i": 0,
+        "j": 2,
+        "size": [
+          1,
+          1
+        ],
+        "rot": 1
+      }
+    },
+    "windmill": {
+      "name": "Windmill",
+      "size": [
+        4,
+        4
+      ],
+      "style": "windmill",
+      "animal_cap": 3,
+      "fixture": {
+        "type": "millstone",
+        "name": "Millstone",
+        "i": 1,
+        "j": 1,
+        "size": [
+          2,
+          2
+        ],
+        "rot": 0
+      }
+    },
+    "tower": {
+      "name": "Stargazer tower",
+      "size": [
+        4,
+        4
+      ],
+      "style": "tower",
+      "animal_cap": 3,
+      "fixture": {
+        "type": "telescope",
+        "name": "Great telescope",
+        "i": 0,
+        "j": 0,
+        "size": [
+          1,
+          1
+        ],
+        "rot": 0
+      }
+    },
+    "library": {
+      "name": "Cloud library",
+      "size": [
+        6,
+        6
+      ],
+      "style": "library",
+      "animal_cap": 5,
+      "fixture": {
+        "type": "shelves",
+        "name": "Built-in shelves",
+        "i": 0,
+        "j": 1,
+        "size": [
+          4,
+          1
+        ],
+        "rot": 1
+      }
+    }
+  },
+  "furniture": {
+    "armchair": {
+      "name": "Armchair",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "timber": 30,
+        "crystal": 1
+      },
+      "desc": "Deep enough to fall asleep in."
+    },
+    "sofa": {
+      "name": "Sofa",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "timber": 60,
+        "stone": 5,
+        "crystal": 3
+      },
+      "desc": "Room for two, or one cat."
+    },
+    "bed": {
+      "name": "Quilted bed",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "timber": 55,
+        "crystal": 3
+      },
+      "desc": "A patchwork quilt and a plump pillow."
+    },
+    "table": {
+      "name": "Dining table",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "timber": 70,
+        "stone": 10,
+        "crystal": 2
+      },
+      "desc": "Set for tea, always."
+    },
+    "sidetable": {
+      "name": "Side table",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "timber": 15
+      },
+      "desc": "Holds one teacup, perfectly."
+    },
+    "bookshelf": {
+      "name": "Bookshelf",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "timber": 40,
+        "crystal": 1
+      },
+      "desc": "Packed with well-loved books."
+    },
+    "lamp": {
+      "name": "Floor lamp",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "timber": 12,
+        "stone": 6,
+        "crystal": 1
+      },
+      "desc": "A warm pool of light."
+    },
+    "plant": {
+      "name": "Potted plant",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "timber": 6,
+        "stone": 8
+      },
+      "desc": "A cheerful monstera."
+    },
+    "desk": {
+      "name": "Writing desk",
+      "size": [
+        2,
+        1
+      ],
+      "cost": {
+        "timber": 50,
+        "stone": 5,
+        "crystal": 2
+      },
+      "desc": "With a green banker's lamp."
+    },
+    "globe": {
+      "name": "Globe",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "timber": 20,
+        "stone": 20,
+        "crystal": 4
+      },
+      "desc": "Turns slowly on its brass stand."
+    },
+    "petbed": {
+      "name": "Pet bed",
+      "size": [
+        1,
+        1
+      ],
+      "cost": {
+        "timber": 20,
+        "crystal": 2
+      },
+      "walkable": true,
+      "desc": "Animals nap here. They walk right onto it."
+    },
+    "kilim": {
+      "name": "Kilim runner",
+      "size": [
+        3,
+        1
+      ],
+      "cost": {
+        "timber": 180,
+        "stone": 120,
+        "crystal": 20
+      },
+      "layer": "rug",
+      "desc": "Flat-woven by hand. Priced as if it can fly."
+    },
+    "oushak": {
+      "name": "Oushak rug",
+      "size": [
+        2,
+        2
+      ],
+      "cost": {
+        "timber": 320,
+        "stone": 160,
+        "crystal": 40
+      },
+      "layer": "rug",
+      "desc": "Gently faded on purpose, which somehow costs extra."
+    },
+    "hereke": {
+      "name": "Hereke silk rug",
+      "size": [
+        3,
+        3
+      ],
+      "cost": {
+        "timber": 900,
+        "stone": 400,
+        "crystal": 120
+      },
+      "layer": "rug",
+      "desc": "Hand-knotted silk. Worth every crystal, probably."
+    }
+  },
+  "animals": {
+    "cat": {
+      "name": "Cat",
+      "cost": {
+        "crystal": 15,
+        "timber": 10
+      },
+      "desc": "Naps in sunbeams. Judges your furniture."
+    },
+    "rabbit": {
+      "name": "Rabbit",
+      "cost": {
+        "crystal": 12,
+        "timber": 8
+      },
+      "desc": "Hops about and nibbles things."
+    },
+    "squirrel": {
+      "name": "Squirrel",
+      "cost": {
+        "crystal": 10,
+        "timber": 6
+      },
+      "desc": "Busy in short, important bursts."
+    },
+    "raccoon": {
+      "name": "Raccoon",
+      "cost": {
+        "crystal": 20,
+        "timber": 10
+      },
+      "desc": "Curious about everything you own."
+    },
+    "porcupine": {
+      "name": "Porcupine",
+      "cost": {
+        "crystal": 25,
+        "timber": 10
+      },
+      "desc": "Slow, round and quietly proud."
+    }
+  },
+  "island_animal_cap": 4,
+  "max_friends": 5,
+  "pet_names": [
+    "Biscuit",
+    "Juniper",
+    "Pickle",
+    "Mochi",
+    "Clover",
+    "Pip",
+    "Hazel",
+    "Basil",
+    "Fig",
+    "Maple",
+    "Pudding",
+    "Nutmeg",
+    "Willow",
+    "Pebble",
+    "Olive",
+    "Bramble",
+    "Thistle",
+    "Acorn",
+    "Marzipan",
+    "Dumpling",
+    "Moss",
+    "Button",
+    "Sprout",
+    "Toffee",
+    "Quince",
+    "Saffron",
+    "Noodle",
+    "Bean",
+    "Poppy",
+    "Crumpet",
+    "Truffle",
+    "Sage",
+    "Wafer",
+    "Jellybean",
+    "Pumpkin",
+    "Teacake",
+    "Puddle",
+    "Cinder",
+    "Bobbin",
+    "Honey"
+  ],
+  "sky": {
+    "day_night": true,
+    "times": {
+      "dawn": "5:45",
+      "sunrise": "6:45",
+      "day": "8:00",
+      "golden": "18:00",
+      "sunset": "19:00",
+      "dusk": "20:00",
+      "night": "21:00"
+    }
+  }
+}

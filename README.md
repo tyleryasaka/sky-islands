@@ -26,7 +26,7 @@ Do anki ➡️ build and customize sky islands :)
 
 Each of you does this once:
 
-1. On GitHub, go to Settings → Developer settings → Personal access tokens → Tokens (classic) and generate a token with only the **gist** box ticked.
+1. On GitHub, go to Settings → Credentials → Personal access tokens (classic) → Generate a token (classic). Tick the **gist** box and nothing else. Click "Generate Token". Copy the resulting token to your clipboard. This is your personal token, don't share with anyone.
 2. In Sky Islands, open Settings (the gear), paste the token and click Save settings. Your world code appears after the first save.
 3. Swap world codes. You can add up to 5 friends, and each friend adds your code on their side.
 
